@@ -1,0 +1,80 @@
+/* Developer homepage. Each project keeps its own styles and assets. */
+.folio {
+  --ink: #183045;
+  --slate: #4b5d6b;
+  --rule: #d6dce0;
+  --accent: #94532c;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  margin: 0;
+  background: #fbfbf9;
+  color: var(--ink);
+  font: 1rem/1.6 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+.folio * {box-sizing: border-box}
+.folio a {color: inherit; text-underline-offset: .24em; text-decoration-thickness: 1px}
+.folio a:focus-visible {outline: 3px solid #b06531; outline-offset: 5px}
+.folio .jump {position: absolute; top: -10rem; background: white; padding: .5rem 1rem}
+.folio .jump:focus {top: .8rem; left: .8rem; z-index: 3}
+.folio .frame {width: min(1100px, calc(100% - 7rem)); margin: 0 auto}
+.folio .mast, .folio .mast nav, .folio .credits, .folio .address {display: flex; align-items: center}
+.folio .mast {justify-content: space-between; padding: 1.35rem 0; border-bottom: 1px solid var(--rule)}
+.folio .mark {font: italic 2.1rem/1 var(--serif); letter-spacing: -.085em; text-decoration: none}
+.folio .mark i {margin-left: .04em; color: var(--accent)}
+.folio .mast nav {gap: clamp(1.6rem, 4vw, 3rem); font-size: .95rem; font-weight: 500}
+.folio .mast nav a {text-decoration: none; padding: .25rem 0}
+.folio .mast nav a:hover, .folio .credits a:hover {color: var(--accent); text-decoration: underline}
+.folio .intro {padding: clamp(3.4rem, 6vw, 5rem) 0 clamp(3rem, 5.2vw, 4.5rem)}
+.folio .overline {font: 600 .8125rem/1.6 var(--sans); letter-spacing: .15em; text-transform: uppercase; margin: 0; color: var(--accent)}
+.folio h1 {font: 400 clamp(3.6rem, 7.7vw, 6.9rem)/1.04 var(--serif); color: var(--ink); letter-spacing: -.052em; margin: .65rem 0 1.15rem}
+.folio h1 em {font-weight: 400}
+.folio .bio {font-size: clamp(1.1rem, 1.65vw, 1.35rem); line-height: 1.55; color: var(--slate); max-width: 46rem; margin: 0; text-wrap: pretty}
+.folio .section-label {display: flex; align-items: center; gap: 1.4rem; margin: 0 0 1.35rem; font: 400 1.7rem/1.25 var(--serif); letter-spacing: -.025em}
+.folio .section-label::after {content: ""; flex: 1; height: 1px; background: var(--rule)}
+.folio .feature {background: #103c32; color: #fffdf7; border-radius: .8rem; display: grid; grid-template-columns: 1.1fr .9fr; overflow: hidden; position: relative; isolation: isolate}
+.folio .project-copy {padding: clamp(2rem, 4vw, 3.2rem) 0 clamp(2rem, 4vw, 3.2rem) clamp(2rem, 4vw, 3.2rem); z-index: 1}
+.folio .feature .overline {color: #e9cb90; letter-spacing: .125em}
+.folio .feature h3 {font: 400 clamp(2.8rem, 4.8vw, 4.3rem)/1.1 var(--serif); letter-spacing: -.035em; margin: .55rem 0 .8rem}
+.folio .feature h3 a {text-decoration: none}
+.folio .feature p:not(.overline) {color: #e0eae3; font-size: 1.075rem; margin: 0; max-width: 29rem; text-wrap: pretty}
+.folio .project-links {display: flex; flex-wrap: wrap; gap: 1.4rem; align-items: center; margin-top: 1.75rem; font-size: .95rem}
+.folio .project-links a:hover {color: #f3d9a7}
+.folio .project-links .open {display: inline-block; padding: .7rem 1.25rem; border-radius: .3rem; color: #103c32; background: #f5ecd9; font-weight: 650; text-decoration: none}
+.folio .project-links .open:hover {color: #103c32; background: #e9cb90}
+.folio .art {position: relative; display: grid; place-items: center; min-height: 100%; text-decoration: none}
+.folio .art::before {content: ""; position: absolute; width: 106%; aspect-ratio: 1; border-radius: 50%; border: 1px solid #e9cb9029; box-shadow: 0 0 0 3.4rem #103c32, 0 0 0 calc(3.4rem + 1px) #e9cb9020, 0 0 0 6.8rem #103c32, 0 0 0 calc(6.8rem + 1px) #e9cb9018; background: radial-gradient(circle, #427460 0, #194b3d 58%, #103c32 70%)}
+.folio .art::after {content: ""; pointer-events: none; position: absolute; border-radius: 50%; width: 83%; aspect-ratio: 1; border: 1px solid #e9cb902b}
+.folio .art img {z-index: 1; position: relative; width: min(48%, 232px); height: auto; border-radius: 20%; box-shadow: 0 1.2rem 2.5rem #041b1770; transform: rotate(7deg); transition: transform .3s ease}
+.folio .art:hover img {transform: rotate(3deg) translateY(-4px)}
+.folio .credits {justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin: 3.2rem 0 0; padding: 1.8rem 0 2.6rem; border-top: 1px solid var(--rule)}
+.folio .credits p {margin: 0; line-height: 1.5}
+.folio .credits .regtitle {color: var(--slate); font-size: .9rem; margin-bottom: .3rem}
+.folio .credits .registered {font-size: .88rem; font-weight: 600; letter-spacing: .035em}
+.folio .address {gap: .7rem; font-size: 1rem; overflow-wrap: anywhere}
+.folio .address svg {width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 1.35}
+@media(max-width: 860px) {
+  .folio .frame {width: calc(100% - 4rem)}
+  .folio .feature {grid-template-columns: 1.15fr .85fr}
+  .folio .project-links {gap: 1.1rem}
+  .folio .art img {width: 58%}
+}
+@media(max-width: 680px) {
+  .folio .frame {width: calc(100% - 2.5rem)}
+  .folio .intro {padding: 2.9rem 0 2.7rem}
+  .folio h1 {font-size: clamp(3.2rem, 11.5vw, 4.7rem)}
+  .folio h1 em {display: block}
+  .folio .feature {display: flex; flex-direction: column}
+  .folio .art {position: absolute; width: 26%; top: 1.4rem; right: 1.25rem; min-height: 0; max-width: 7rem}
+  .folio .art::before {box-shadow: none; width: 136%; border: 0; background: radial-gradient(circle, #427460, transparent 70%)}
+  .folio .art::after {border: 0}
+  .folio .art img {width: 78%; border-radius: 20%}
+  .folio .feature .overline {max-width: 65%; font-size: .76rem}
+  .folio .feature h3 {font-size: clamp(2rem, 8.2vw, 3.2rem); margin-bottom: 1.35rem; width: 67%}
+  .folio .project-copy {padding: 1.65rem 1.3rem 1.8rem; z-index: auto}
+  .folio .feature p:not(.overline) {font-size: 1rem; position: relative; margin-top: 1.6rem}
+  .folio .project-links {gap: 1.15rem; margin-top: 1.5rem}
+  .folio .open {text-align: center; flex-basis: 100%}
+  .folio .credits {margin-top: 2.5rem; padding-top: 1.4rem; gap: 1.2rem}
+}
+@media(prefers-reduced-motion: reduce) {.folio .art img {transition: none}}
